@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Webpage Colour Changer",
+  "version": "1.0",
+  "description": "Change the background color of any webpage to a random color.",
+  "permissions": ["activeTab", "scripting"],
+  "default_icon": "icon.png",
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

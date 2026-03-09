@@ -1,0 +1,12 @@
+body {
+  width: 200px;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+}
+h2 {
+  font-size: 1.1em;
+}
+#randomBtn {
+  width: 100%;
+  margin-top: 10px;
+}
